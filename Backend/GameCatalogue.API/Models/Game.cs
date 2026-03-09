@@ -15,5 +15,6 @@ public class Game
     [MaxLength(100)]
     public required string Platform { get; set; }
 
+    [Range(1970, int.MaxValue, ErrorMessage = "Release year must be 1970 or later")]
     public int ReleaseYear { get; set; }
 }

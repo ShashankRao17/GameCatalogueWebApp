@@ -24,10 +24,12 @@ namespace GameCatalogue.API.Migrations
 
                     b.Property<string>("Genre")
                         .IsRequired()
+                        .HasMaxLength(100)
                         .HasColumnType("TEXT");
 
                     b.Property<string>("Platform")
                         .IsRequired()
+                        .HasMaxLength(100)
                         .HasColumnType("TEXT");
 
                     b.Property<int>("ReleaseYear")
@@ -35,11 +37,15 @@ namespace GameCatalogue.API.Migrations
 
                     b.Property<string>("Title")
                         .IsRequired()
+                        .HasMaxLength(200)
                         .HasColumnType("TEXT");
 
                     b.HasKey("Id");
 
-                    b.ToTable("Games");
+                    b.ToTable("Games", t =>
+                        {
+                            t.HasCheckConstraint("CK_Game_ReleaseYear", "ReleaseYear >= 1970");
+                        });
 
                     b.HasData(
                         new

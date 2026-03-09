@@ -11,7 +11,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2732b232-d132-4b3f-9e14-e18f4bdcc48a" name="Changes" comment="" />
+    <list default="true" id="2732b232-d132-4b3f-9e14-e18f4bdcc48a" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Backend/GameCatalogue.API/Models/Game.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Backend/GameCatalogue.API/Models/Game.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Frontend/game-catalogue" beforeDir="false" afterPath="$PROJECT_DIR$/Frontend/game-catalogue" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -23,6 +26,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "ShashankRao17"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/ShashankRao17/GameCatalogueWebApp.git",
+    "accountId": "e81c26e9-9c77-4431-8386-532936f4c967"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -110,7 +125,7 @@
       <workItem from="1773016665114" duration="3000" />
       <workItem from="1773016681268" duration="68000" />
       <workItem from="1773016773922" duration="67000" />
-      <workItem from="1773016863770" duration="8433000" />
+      <workItem from="1773016863770" duration="8827000" />
     </task>
     <servers />
   </component>
